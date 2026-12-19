@@ -4,20 +4,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Musics Andrade | Escola de Música</title>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
-    <link rel="shortcut icon" href="./img/logo.jpg" type="image/x-icon">
+    <title>Musics Andrade | Aulas de Violão, Guitarra, Contrabaixo e Teclado em São Paulo</title>
+    <meta name="description"
+        content="Escola de música em São Paulo desde 2018. Aulas presenciais e online de violão, guitarra, contrabaixo e teclado, com método personalizado para todos os níveis. Fale pelo WhatsApp.">
+    <meta name="theme-color" content="#FAF8F4">
 
+    <!-- Compartilhamento (WhatsApp, Facebook, LinkedIn…)
+         Quando o site tiver domínio, adicione também:
+         <meta property="og:url" content="https://SEU-DOMINIO.com.br/">
+         <meta property="og:image" content="https://SEU-DOMINIO.com.br/img/hero.webp"> -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Musics Andrade">
+    <meta property="og:title" content="Musics Andrade | Escola de Música em São Paulo">
+    <meta property="og:description"
+        content="Aulas presenciais e online de violão, guitarra, contrabaixo e teclado. Método personalizado para todos os níveis.">
+
+    <link rel="icon" href="./img/logo.jpg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="./img/logo.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="preload" as="image" href="./img/hero.webp" fetchpriority="high">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Marca que o JS está ativo (as animações de entrada só se aplicam com JS) -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": ["EducationalOrganization", "LocalBusiness"],
+        "name": "Musics Andrade",
+        "description": "Escola de música com aulas presenciais e online de violão, guitarra, contrabaixo e teclado.",
+        "founder": { "@type": "Person", "name": "Jonatas Andrade" },
+        "foundingDate": "2018",
+        "telephone": "+5511977719678",
+        "image": "img/hero.webp",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua Maria Benedita Rodrigues, 85",
+            "addressLocality": "São Paulo",
+            "addressRegion": "SP",
+            "postalCode": "05851-280",
+            "addressCountry": "BR"
+        },
+        "sameAs": ["https://www.instagram.com/musicsandrade"]
+    }
+    </script>
 </head>
 
 <body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
     <!-- NAV -->
-    <nav id="navbar">
-        <div class="nav-logo">Musics Andrade</div>
+    <nav id="navbar" aria-label="Menu principal">
+        <a class="nav-logo" href="#hero">Musics Andrade</a>
         <ul class="nav-links">
             <li><a href="#about">Sobre</a></li>
             <li><a href="#instrumentos">Aulas</a></li>
@@ -25,328 +71,359 @@
             <li><a href="#localizacao">Localização</a></li>
             <li><a href="#contato">Contato</a></li>
         </ul>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
+        <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false"
+            aria-controls="mobileMenu">
             <span></span><span></span><span></span>
         </button>
     </nav>
 
     <!-- MOBILE MENU -->
     <div class="mobile-menu" id="mobileMenu">
-        <a href="#about" onclick="closeMenu()">Sobre</a>
-        <a href="#instrumentos" onclick="closeMenu()">Aulas</a>
-        <a href="#carrossel" onclick="closeMenu()">Galeria</a>
-        <a href="#localizacao" onclick="closeMenu()">Localização</a>
-        <a href="#contato" onclick="closeMenu()">Contato</a>
+        <a href="#about">Sobre</a>
+        <a href="#instrumentos">Aulas</a>
+        <a href="#carrossel">Galeria</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#contato">Contato</a>
     </div>
 
-    <!-- HERO -->
-    <section id="hero">
-        <div class="hero-bg"></div>
-        <div class="hero-content">
-            <!--  <div class="hero-logo">
-                <img class="hero-logo-placeholder" src="./img/logo.jpg">
-            </div> -->
-            <div class="hero-tag">Desde 2018 · São Paulo</div>
-            <h1 class="hero-title">Musics<br><em>Andrade</em></h1>
-            <p class="hero-sub">Escola de Música · Jonatas Andrade<br>Transformando vidas através da música</p>
-            <a href="#contato" class="hero-cta">Quero me Matricular</a>
-        </div>
-    </section>
+    <main id="conteudo">
 
-    <!-- SOBRE -->
-    <section id="about">
-        <div class="about-visual reveal">
-            <div class="about-img-box">
-                <img class="emoji" src="./img/image copy.png" alt="">
+        <!-- HERO -->
+        <section id="hero">
+            <div class="hero-bg" role="img" aria-label="Jonatas Andrade, professor e diretor da Musics Andrade, com um teclado"></div>
+            <div class="hero-content">
+                <div class="hero-tag">Desde 2018 · São Paulo</div>
+                <h1 class="hero-title"><span class="hl">Musics</span><span class="hl"><em>Andrade</em></span></h1>
+                <p class="hero-sub">Escola de Música · Jonatas Andrade<br>Transformando vidas através da música</p>
+                <a href="#contato" class="hero-cta">Quero me Matricular</a>
             </div>
-            <div class="about-badge">
-                <strong>+8</strong>
-                <span>Anos de<br>Experiência</span>
-            </div>
-        </div>
+        </section>
 
-        <div class="about-text">
-            <div class="reveal reveal-delay-1">
-                <p class="section-label">Nossa História</p>
-                <h2 class="section-title">Paixão pela música<br>que transforma vidas</h2>
-            </div>
-            <p class="section-desc reveal reveal-delay-2">
-                Desde 2018, a Musics Andrade oferece aulas presenciais e online em São Paulo. Sob a direção de Jonatas
-                Andrade, licenciado pela Faculdade Paulista, desenvolvemos o potencial musical de cada aluno com método
-                claro e muita dedicação.
-            </p>
-            <div class="about-pillars reveal reveal-delay-3">
-                <div class="pillar">
-                    <div class="pillar-dot"></div>
-                    <p>Aulas Online e Presenciais disponíveis</p>
+        <!-- SOBRE -->
+        <section id="about">
+            <div class="about-visual reveal">
+                <div class="about-img-box">
+                    <img src="./img/sobre.webp" width="358" height="577" loading="lazy" decoding="async"
+                        alt="Jonatas Andrade sorrindo, segurando uma guitarra vermelha">
                 </div>
-                <div class="pillar">
-                    <div class="pillar-dot"></div>
-                    <p>Professor licenciado pela Faculdade Paulista</p>
-                </div>
-                <div class="pillar">
-                    <div class="pillar-dot"></div>
-                    <p>Método personalizado para cada aluno</p>
-                </div>
-                <div class="pillar">
-                    <div class="pillar-dot"></div>
-                    <p>Todos os níveis — do iniciante ao avançado</p>
+                <div class="about-badge">
+                    <strong>+<span data-count="8">8</span></strong>
+                    <span>Anos de<br>Experiência</span>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- INSTRUMENTOS -->
-    <section id="instrumentos">
-        <div class="instrumentos-header">
-            <p class="section-label reveal">O que ensinamos</p>
-            <h2 class="section-title reveal reveal-delay-1">Escolha seu instrumento</h2>
-            <p class="section-desc reveal reveal-delay-2">Aulas para todos os níveis, com método progressivo e
-                divertido.</p>
-        </div>
-        <div class="instrumentos-grid">
-            <div class="instrumento-card reveal">
-                <div class="instrumento-icon">🎸</div>
-                <h3>Violão</h3>
-
+            <div class="about-text">
+                <div class="reveal reveal-delay-1">
+                    <p class="section-label">Nossa História</p>
+                    <h2 class="section-title">Paixão pela música<br>que transforma vidas</h2>
+                </div>
+                <p class="section-desc reveal reveal-delay-2">
+                    Desde 2018, a Musics Andrade oferece aulas presenciais e online em São Paulo. Sob a direção de
+                    Jonatas Andrade, licenciado pela Faculdade Paulista de Artes, desenvolvemos o potencial musical de
+                    cada aluno com método claro e muita dedicação.
+                </p>
+                <ul class="about-pillars stagger">
+                    <li class="pillar">
+                        <span class="pillar-dot" aria-hidden="true"></span>
+                        <p>Aulas Online e Presenciais disponíveis</p>
+                    </li>
+                    <li class="pillar">
+                        <span class="pillar-dot" aria-hidden="true"></span>
+                        <p>Professor licenciado pela Faculdade Paulista de Artes</p>
+                    </li>
+                    <li class="pillar">
+                        <span class="pillar-dot" aria-hidden="true"></span>
+                        <p>Método personalizado para cada aluno</p>
+                    </li>
+                    <li class="pillar">
+                        <span class="pillar-dot" aria-hidden="true"></span>
+                        <p>Todos os níveis — do iniciante ao avançado</p>
+                    </li>
+                </ul>
             </div>
-            <div class="instrumento-card reveal reveal-delay-1">
-                <div class="instrumento-icon">⚡</div>
-                <h3>Guitarra</h3>
+        </section>
 
+        <!-- INSTRUMENTOS -->
+        <section id="instrumentos">
+            <div class="instrumentos-header">
+                <p class="section-label reveal">O que ensinamos</p>
+                <h2 class="section-title reveal reveal-delay-1">Escolha seu instrumento</h2>
+                <p class="section-desc reveal reveal-delay-2">Aulas para todos os níveis, com método progressivo e
+                    divertido.</p>
             </div>
-            <div class="instrumento-card reveal reveal-delay-2">
-                <div class="instrumento-icon">🎵</div>
-                <h3>Contrabaixo</h3>
-
+            <div class="instrumentos-grid">
+                <a class="instrumento-card reveal" href="#contato" data-instrumento="Violão">
+                    <div class="instrumento-icon" aria-hidden="true">🎸</div>
+                    <h3>Violão</h3>
+                    <p>Acordes, ritmos e repertório, do primeiro contato às músicas que você ama.</p>
+                    <span class="instrumento-link">Quero aprender <span class="arrow" aria-hidden="true">→</span></span>
+                </a>
+                <a class="instrumento-card reveal reveal-delay-1" href="#contato" data-instrumento="Guitarra">
+                    <div class="instrumento-icon" aria-hidden="true">⚡</div>
+                    <h3>Guitarra</h3>
+                    <p>Técnica, timbre, riffs e solos com um método progressivo.</p>
+                    <span class="instrumento-link">Quero aprender <span class="arrow" aria-hidden="true">→</span></span>
+                </a>
+                <a class="instrumento-card reveal reveal-delay-2" href="#contato" data-instrumento="Contrabaixo">
+                    <div class="instrumento-icon" aria-hidden="true">🎵</div>
+                    <h3>Contrabaixo</h3>
+                    <p>Groove, ritmo e percepção: a base que sustenta qualquer banda.</p>
+                    <span class="instrumento-link">Quero aprender <span class="arrow" aria-hidden="true">→</span></span>
+                </a>
+                <a class="instrumento-card reveal reveal-delay-3" href="#contato" data-instrumento="Teclado">
+                    <div class="instrumento-icon" aria-hidden="true">🎹</div>
+                    <h3>Teclado</h3>
+                    <p>Teoria, harmonia e prática para tocar com segurança.</p>
+                    <span class="instrumento-link">Quero aprender <span class="arrow" aria-hidden="true">→</span></span>
+                </a>
             </div>
-            <div class="instrumento-card reveal reveal-delay-3">
-                <div class="instrumento-icon">🎹</div>
-                <h3>Teclado</h3>
+        </section>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- CARROSSEL -->
-    <section id="carrossel">
-        <div class="carrossel-header">
-            <div>
-                <p class="section-label reveal">Momentos</p>
-                <h2 class="section-title reveal reveal-delay-1">Nosso trabalho<br>& eventos</h2>
-            </div>
-            <div class="carrossel-controls reveal reveal-delay-2">
-                <button class="ctrl-btn" id="prevBtn" aria-label="Anterior">&#8592;</button>
-                <button class="ctrl-btn" id="nextBtn" aria-label="Próximo">&#8594;</button>
-            </div>
-        </div>
-
-        <div class="carousel-viewport">
-            <div class="carousel-track" id="carouselTrack">
-
-                <!--
-        ╔══════════════════════════════════════════════════════╗
-        ║  COMO ADICIONAR FOTOS:                               ║
-        ║  Copie um bloco <div class="slide"> abaixo          ║
-        ║  e troque o src da <img> pela URL da sua foto.      ║
-        ║  Para foto local use: src="nome-do-arquivo.jpg"     ║
-        ╚══════════════════════════════════════════════════════╝
-      -->
-
-                <!-- SLIDE 1 -->
-                <div class="slide">
-                    <img src="./img/whats4.jpeg" alt="Aula de guitarra" loading="lazy">
-                    <div class="slide-caption"><span>Aulas de Guitarra</span></div>
-                </div>
-
-                <!-- SLIDE 2 -->
-                <div class="slide">
-                    <img src="./img/whats3.jpeg" alt="Violão" loading="lazy">
-                    <div class="slide-caption"><span>Violão Acústico</span></div>
-                </div>
-
-                <!-- SLIDE 3 -->
-                <div class="slide">
-                    <img src="./img/whats2.jpeg" alt="Teclado" loading="lazy">
-                    <div class="slide-caption"><span>Teclado</span></div>
-                </div>
-
-                <!-- SLIDE 4 -->
-                <div class="slide">
-                    <img src="./img/WhatsApp Image 2026-06-04 at 15.03.22.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <!-- SLIDE 5 — placeholder (substitua pela sua foto) -->
-                <div class="slide">
-                    <img src="./img/whats5.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats6.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats7.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats8.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats9.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats10.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats11.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats13.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats14.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats15.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats16.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-                <div class="slide">
-                    <img src="./img/whats17.jpeg" alt="Evento" loading="lazy">
-                    <div class="slide-caption"><span>Eventos & Apresentações</span></div>
-                </div>
-
-
-
-            </div>
-        </div><!-- /.carousel-viewport -->
-
-        <div class="carousel-dots" id="carouselDots"></div>
-    </section>
-
-    <!-- LOCALIZAÇÃO -->
-    <section id="localizacao">
-        <div class="map-container reveal">
-            <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.368418112222!2d-46.75683672548335!3d-23.662779365324386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce53d3bb77a371%3A0xcacf0d7b0f8e4fe2!2sR.%20Maria%20Benedita%20Rodrigues%2C%2085%20-%20Parque%20Santo%20Ant%C3%B4nio%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005851-280!5e0!3m2!1spt-BR!2sbr!4v1780971034140!5m2!1spt-BR!2sbr"
-                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
-        <div class="localizacao-info">
-            <div class="reveal">
-                <p class="section-label">Onde estamos</p>
-                <h2 class="section-title">Venha nos visitar</h2>
-            </div>
-            <div class="info-item reveal reveal-delay-1">
-                <div class="info-icon">📍</div>
+        <!-- CARROSSEL -->
+        <section id="carrossel">
+            <div class="carrossel-header">
                 <div>
-                    <h4>Endereço</h4>
-                    <p>Rua Maria Benedita Rodrigues, 85<br>Parque Santo Antônio, São Paulo – SP</p>
+                    <p class="section-label reveal">Momentos</p>
+                    <h2 class="section-title reveal reveal-delay-1">Nosso trabalho<br>&amp; eventos</h2>
+                </div>
+                <div class="carrossel-controls reveal reveal-delay-2">
+                    <span class="carrossel-count" id="carouselCount" aria-hidden="true">01 / 18</span>
+                    <button class="ctrl-btn" id="prevBtn" type="button" aria-label="Foto anterior">&#8592;</button>
+                    <button class="ctrl-btn" id="nextBtn" type="button" aria-label="Próxima foto">&#8594;</button>
                 </div>
             </div>
-            <div class="info-item reveal reveal-delay-2">
-                <div class="info-icon">📱</div>
-                <div>
-                    <h4>WhatsApp</h4>
-                    <p>Fale direto com a gente pelo botão flutuante.</p>
-                </div>
-            </div>
-            <div class="info-item reveal reveal-delay-3">
-                <div class="info-icon">🕐</div>
-                <div>
-                    <h4>Horários</h4>
-                    <p>Segunda a Sábado<br>Aulas Online e Presenciais</p>
-                </div>
-            </div>
-            <div class="info-item reveal reveal-delay-4">
-                <div class="info-icon">🎓</div>
-                <div>
-                    <h4>Certificação</h4>
-                    <p>Professor licenciado pela Faculdade Paulista de Artes</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- CONTATO -->
-    <section id="contato">
-        <div class="contato-inner">
-            <p class="section-label reveal">Matricule-se</p>
-            <h2 class="section-title reveal reveal-delay-1">Comece sua jornada musical</h2>
-            <p class="section-desc reveal reveal-delay-2">Preencha e enviamos direto pelo WhatsApp. Simples assim!</p>
+            <div class="carousel-viewport" id="carouselViewport" tabindex="0" role="region"
+                aria-roledescription="carrossel" aria-label="Galeria de fotos da escola">
+                <div class="carousel-track" id="carouselTrack">
 
-            <div class="form-grid reveal reveal-delay-3">
-                <div class="form-group">
-                    <label for="nome">Seu nome</label>
-                    <input type="text" id="nome" placeholder="Ex: Maria Silva" autocomplete="off">
+                    <!--
+                      COMO ADICIONAR FOTOS
+                      Copie um bloco <figure class="slide"> abaixo, troque o src e o alt.
+                      O ajuste --pos controla qual parte da foto fica visível (ex.: "center 25%"
+                      mostra mais a parte de cima — bom para focar em rostos).
+                      Dica: use imagens com até ~1100px de largura (.webp ou .jpg) para o site carregar rápido.
+                    -->
+
+                    <figure class="slide">
+                        <img src="./img/galeria-04.webp" alt="Alunos e professor tocando juntos em uma sala de aula com teclado, bateria e guitarras" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Prática em grupo</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-03.webp" style="--pos:center 28%" alt="Jonatas Andrade tocando guitarra em uma apresentação" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Apresentações ao vivo</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-02.webp" style="--pos:center 40%" alt="Aula de violão com professor e alunos crianças" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Violão</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-15.webp" style="--pos:center 40%" alt="Aula online: professor aparecendo na tela do computador" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas Online</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-14.webp" style="--pos:center 12%" alt="Aluna tocando teclado" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Teclado</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-06.webp" alt="Professor tocando contrabaixo e cantando em uma apresentação" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Apresentações ao vivo</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-11.webp" style="--pos:center 25%" alt="Aluno tocando violão durante a aula" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Violão</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-07.webp" alt="Foto em grupo com alunos, professores e familiares após um evento" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Eventos &amp; Apresentações</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-16.webp" style="--pos:center 12%" alt="Aluno tocando guitarra vermelha" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Guitarra</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-09.webp" style="--pos:center 30%" alt="Professor posando com grupo de alunos" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Nossos alunos</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-13.webp" style="--pos:center 20%" alt="Aluna sorrindo com violão" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Violão</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-08.webp" style="--pos:center 30%" alt="Professor tocando violão e cantando em uma apresentação" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Apresentações ao vivo</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-18.webp" style="--pos:center 35%" alt="Aluna tocando teclado durante a aula" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Teclado</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-10.webp" style="--pos:center 38%" alt="Professor e aluna com violões durante a aula" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas Presenciais</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-12.webp" style="--pos:center 35%" alt="Aluna tocando violão com guitarras penduradas na parede ao fundo" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Violão</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-17.webp" style="--pos:center 35%" alt="Aluno tocando violão durante a aula" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Violão</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-evento.webp" style="--pos:center 30%" alt="Professor e aluno tocando guitarra e teclado em uma apresentação" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Eventos &amp; Apresentações</span></figcaption>
+                    </figure>
+
+                    <figure class="slide">
+                        <img src="./img/galeria-05.webp" alt="Aula de violão com alunas e professor" loading="lazy" decoding="async">
+                        <figcaption class="slide-caption"><span>Aulas de Violão</span></figcaption>
+                    </figure>
+
                 </div>
-                <div class="form-group">
-                    <label for="telefone">Telefone / WhatsApp</label>
-                    <input type="tel" id="telefone" placeholder="(11) 99999-9999">
+            </div><!-- /.carousel-viewport -->
+
+            <div class="carousel-dots" id="carouselDots"></div>
+        </section>
+
+        <!-- LOCALIZAÇÃO -->
+        <section id="localizacao">
+            <div class="map-container reveal">
+                <iframe title="Mapa com a localização da Musics Andrade"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.368418112222!2d-46.75683672548335!3d-23.662779365324386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce53d3bb77a371%3A0xcacf0d7b0f8e4fe2!2sR.%20Maria%20Benedita%20Rodrigues%2C%2085%20-%20Parque%20Santo%20Ant%C3%B4nio%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005851-280!5e0!3m2!1spt-BR!2sbr!4v1780971034140!5m2!1spt-BR!2sbr"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="localizacao-info">
+                <div class="reveal">
+                    <p class="section-label">Onde estamos</p>
+                    <h2 class="section-title">Venha nos visitar</h2>
                 </div>
-                <div class="form-group full">
-                    <label for="instrumento">Instrumento de interesse</label>
-                    <div class="select-wrap">
-                        <select id="instrumento">
-                            <option value="" disabled selected>Selecione um instrumento…</option>
-                            <option value="Violão">🎸 Violão</option>
-                            <option value="Guitarra">⚡ Guitarra</option>
-                            <option value="Contrabaixo">🎵 Contrabaixo</option>
-                            <option value="Teclado">🎹 Teclado</option>
-                        </select>
+                <div class="info-item reveal reveal-delay-1">
+                    <div class="info-icon" aria-hidden="true">📍</div>
+                    <div>
+                        <h3>Endereço</h3>
+                        <p>Rua Maria Benedita Rodrigues, 85<br>Parque Santo Antônio, São Paulo – SP</p>
+                        <a class="info-link" target="_blank" rel="noopener"
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Maria+Benedita+Rodrigues+85+Parque+Santo+Ant%C3%B4nio+S%C3%A3o+Paulo+SP">Abrir
+                            no Google Maps →</a>
+                    </div>
+                </div>
+                <div class="info-item reveal reveal-delay-2">
+                    <div class="info-icon" aria-hidden="true">📱</div>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>Fale direto com a gente.</p>
+                        <a class="info-link" target="_blank" rel="noopener"
+                            href="https://wa.me/5511977719678?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20da%20Musics%20Andrade.">(11)
+                            97771-9678</a>
+                    </div>
+                </div>
+                <div class="info-item reveal reveal-delay-3">
+                    <div class="info-icon" aria-hidden="true">🕐</div>
+                    <div>
+                        <h3>Horários</h3>
+                        <p>Segunda a Sábado<br>Aulas Online e Presenciais</p>
+                    </div>
+                </div>
+                <div class="info-item reveal reveal-delay-4">
+                    <div class="info-icon" aria-hidden="true">🎓</div>
+                    <div>
+                        <h3>Certificação</h3>
+                        <p>Professor licenciado pela Faculdade Paulista de Artes</p>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <button class="form-submit reveal reveal-delay-4" onclick="enviarWhatsApp()">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="white">
-                    <path
-                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
-                </svg>
-                Enviar pelo WhatsApp
-            </button>
-        </div>
-    </section>
+        <!-- CONTATO -->
+        <section id="contato">
+            <div class="contato-inner">
+                <p class="section-label reveal">Matricule-se</p>
+                <h2 class="section-title reveal reveal-delay-1">Comece sua jornada musical</h2>
+                <p class="section-desc reveal reveal-delay-2">Preencha e enviamos direto pelo WhatsApp. Simples assim!
+                </p>
+
+                <form id="matriculaForm" class="reveal reveal-delay-3" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="nome">Seu nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Ex: Maria Silva" autocomplete="name"
+                                required aria-describedby="nome-erro">
+                            <small class="field-error" id="nome-erro" role="alert"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone / WhatsApp</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999"
+                                autocomplete="tel-national" inputmode="tel" maxlength="15" required
+                                aria-describedby="telefone-erro">
+                            <small class="field-error" id="telefone-erro" role="alert"></small>
+                        </div>
+                        <div class="form-group full">
+                            <label for="instrumento">Instrumento de interesse</label>
+                            <div class="select-wrap">
+                                <select id="instrumento" name="instrumento" required aria-describedby="instrumento-erro">
+                                    <option value="" disabled selected>Selecione um instrumento…</option>
+                                    <option value="Violão">🎸 Violão</option>
+                                    <option value="Guitarra">⚡ Guitarra</option>
+                                    <option value="Contrabaixo">🎵 Contrabaixo</option>
+                                    <option value="Teclado">🎹 Teclado</option>
+                                </select>
+                            </div>
+                            <small class="field-error" id="instrumento-erro" role="alert"></small>
+                        </div>
+                    </div>
+
+                    <button class="form-submit" type="submit">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="white"
+                            aria-hidden="true">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                        </svg>
+                        Enviar pelo WhatsApp
+                    </button>
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
 
     <footer>
-        <p>© 2024 <strong>Musics Andrade</strong> · Escola de Música Jonatas Andrade · São Paulo, SP</p>
-        <p style="margin-top:5px;font-size:.75rem">Transformando vidas através da música desde 2018 🎵</p>
+        <p>© <span id="anoAtual">2026</span> <strong>Musics Andrade</strong> · Escola de Música Jonatas Andrade · São Paulo, SP</p>
+        <p class="footer-sub">Transformando vidas através da música desde 2018 🎵</p>
     </footer>
 
     <!-- BOTÕES FLUTUANTES -->
     <div class="float-btns">
-        <a class="float-btn float-btn-wa" href="https://wa.me/5511977719678" target="_blank" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24">
+        <button class="float-btn float-btn-top" id="toTop" type="button" aria-label="Voltar ao topo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z" /></svg>
+        </button>
+        <a class="float-btn float-btn-wa"
+            href="https://wa.me/5511977719678?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20da%20Musics%20Andrade."
+            target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                     d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
             </svg>
         </a>
-        <a class="float-btn float-btn-ig"
-            href="https://www.instagram.com/musicsandrade?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
-            target="_blank" aria-label="Instagram">
-            <svg viewBox="0 0 24 24">
+        <a class="float-btn float-btn-ig" href="https://www.instagram.com/musicsandrade" target="_blank"
+            rel="noopener" aria-label="Instagram da Musics Andrade">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                     d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
             </svg>
